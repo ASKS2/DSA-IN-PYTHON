@@ -72,3 +72,21 @@ result = gradient_descent(
 )
 
 print("Minimum point:", result)
+
+
+
+
+import numpy as np
+
+# Given values
+x = 2
+y = 1
+
+# Calculate partial derivatives
+fx = 2*x + 4*y
+fy = 4*x + 2*y
+
+# Combine into gradient
+gradient = np.array([fx, fy])
+
+print("Gradient:", gradient)
