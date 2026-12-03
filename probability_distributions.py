@@ -3,6 +3,7 @@ import matplotlib.pyplot as plt
 
 np.random.seed(42)
 
+
 # Generate 10,000 samples from each distribution
 bernoulli = np.random.binomial(1, 0.7, 10000)
 
@@ -13,8 +14,10 @@ gaussian = np.random.normal(50, 10, 10000)
 uniform = np.random.uniform(0, 10, 10000)
 
 
+
 # Plot all distributions
 fig, axes = plt.subplots(2, 2, figsize=(12, 8))
+
 
 # Bernoulli
 axes[0, 0].hist(
